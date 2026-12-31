@@ -1,32 +1,13 @@
 <!doctype html>
-<html lang="en">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yufei Li — Electrical Engineering at UC San Diego</title>
 <style>
-*{box-sizing:border-box}
-body{margin:auto;width:89%;max-width:1080px;background:#faf8f1;color:#232822;font:17px/1.65 Arial,sans-serif}
-nav,footer{display:flex;align-items:center;gap:clamp(12px,3vw,40px);padding:22px 0;font-size:14px}
-a{color:inherit;text-underline-offset:5px}a:hover,em,small{color:#a64027}
-nav a:first-child{font:bold 26px Georgia;margin-right:auto;text-decoration:none}
-header,section,article{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:6% 0;border-top:1px solid #bcb9ae}
-h1,h2,h3{font:normal clamp(34px,5vw,68px)/1.04 'Times New Roman',serif;letter-spacing:-.045em;margin:18px 0}
-h1{font-size:clamp(64px,9vw,124px)}h3{font-size:32px;letter-spacing:-.025em}
-small{font:bold 12px/1.5 monospace;letter-spacing:.09em;text-transform:uppercase}
-svg{width:100%;display:block}section{grid-template-columns:32% 1fr;align-items:start}
-article{background:#8c3825;color:white;padding:5%}article small{color:#ffe4bb}
-summary{cursor:pointer;text-decoration:underline;text-underline-offset:5px}
-footer{border-top:1px solid;justify-content:space-between}
-@media(max-width:720px){header,section,article{display:block;padding-block:32px}svg{margin-top:28px}nav{font-size:12px}h2{font-size:45px}}
-nav{flex-wrap:wrap}section>div,article>div{min-width:0}details{margin:1em 0}summary{line-height:1.8}h3:not(:first-child){margin-top:1.3em}.slot{display:grid;place-items:center;aspect-ratio:16/9;border:1px dashed #aaa391;background:#ede8db;color:#625d53;margin:1.3em 0 0}.slot svg{width:32px;margin:0 auto 10px;stroke:currentColor;fill:none;stroke-width:1.4}.slot figcaption{text-align:center}.pending{font-style:italic;color:#6d665d}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:16px}.gallery .slot{aspect-ratio:4/3}article .slot{background:#ffffff0a;border-color:#edb5a5;color:#fff0dc}.portrait{aspect-ratio:4/5;max-width:280px}iframe{width:100%;aspect-ratio:16/9;border:0}figure{margin:2em 0}figcaption{font-size:.9em}article h2{font-size:clamp(36px,5vw,60px)}@media(max-width:520px){nav{gap:11px}nav a:first-child{font-size:21px}h2{font-size:39px}}
-</style>
-<nav id="top"><a href="#top">YL.</a><a href="#rover">Rover</a><a href="#research">Research</a><a href="#hardware">Hardware</a><a href="#stage">Stand-up</a><a href="#about">About</a></nav>
-<main>
-<header><div><small>Electrical Engineering · UC San Diego</small>
-<h1>Yufei <em>Li</em></h1>
-<h3>Why does a circuit work in simulation and surprise me on the bench?</h3>
-<p>That question keeps me moving between circuit design, optical experiments and hands-on debugging. I want to take it all the way down to the chip.</p>
-<a href="#rover">Explore the rover project ↓</a></div>
+*{box-sizing:border-box}body{--paper:#faf8f3;--rust:#ae4524;--ink:#261d19;--serif:Georgia,'Times New Roman',serif;background:var(--paper);color:var(--ink);margin:auto;width:min(90%,1100px);font:17px/1.55 system-ui,sans-serif}a{color:inherit;text-decoration:none}a:hover,em,summary:hover strong,details[open]>summary strong{color:var(--rust)}em{font-style:normal}nav,footer,.bar,label,.links{display:flex;align-items:center;gap:clamp(15px,3vw,38px)}nav,footer{padding:24px 0;font:600 18px var(--serif)}nav a:first-child,footer a:first-child{margin-right:auto}nav a:first-child{font-size:38px;letter-spacing:-2px}nav a:last-child,.cta{padding:9px 18px;border:1px solid;border-radius:40px}header,#about{display:grid;grid-template-columns:1.23fr 1fr;align-items:center;gap:7%;margin:4vw 0 8vw}header svg{width:100%;display:block;border-radius:48% 48% 12px 12px}small,.date{font:600 13px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em}small{color:var(--rust)}h1,h2,h3,strong{font-family:var(--serif);line-height:1.06;letter-spacing:-.045em;margin:0}h1{font-size:clamp(48px,7vw,90px);margin:.22em 0}header p{font:clamp(22px,2.3vw,32px)/1.28 var(--serif);max-width:25em}.cta{background:var(--rust);color:white;border:0;border-radius:8px}.cta:hover{color:white;background:#843317}.links{font:600 17px var(--serif)}.bar{justify-content:space-between;margin-bottom:36px}h2{font-size:clamp(40px,5.6vw,72px)}label{font:bold 22px var(--serif);gap:14px;cursor:pointer}label input{appearance:none;margin:0;width:50px;height:28px;border-radius:18px;background:#cbc3b7;padding:4px;cursor:pointer}label input:before{content:'';display:block;width:20px;height:20px;background:white;border-radius:50%}label input:checked{background:#50694e}label input:checked:before{transform:translateX(22px)}.hint{font-size:14px;color:#655c52;margin-top:4px}
+.year{display:grid;grid-template-columns:16% 84%}h3{font-size:clamp(32px,4.6vw,58px);padding-top:16px}.entry{position:relative;padding:20px 0 24px 3.3%;--accent:var(--rust);scroll-margin-top:28px}.entry:before{content:'';position:absolute;left:0;top:0;bottom:0;width:1.5px;background:#bd6848}.entry:after{content:'';position:absolute;left:-7px;top:29px;border:2px solid var(--accent);width:11px;height:11px;border-radius:50%;background:var(--paper)}.entry[open]:after{background:var(--accent)}.year:first-child .entry:first-child:before{top:32px}.year:last-child .entry:last-child:before{bottom:calc(100% - 36px)}summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}.entry>summary{display:grid;grid-template-columns:8% 25% 1fr 24px;gap:3%;align-items:start}.date{padding-top:6px}.entry>summary:after{content:'+';font:28px var(--serif);align-self:center;text-align:center}.entry[open]>summary:after{content:'−'}strong{display:block;font-size:clamp(25px,2.9vw,36px);margin-bottom:9px;letter-spacing:-.035em}.desc{line-height:1.45;color:#4a413a}.slot{display:grid;place-items:center;aspect-ratio:16/9;width:100%;border-radius:10px;background:#eae5dc;color:#948a7c;overflow:hidden}.slot svg{width:26px}.slot img,.slot video,iframe{width:100%;height:100%;object-fit:cover;border:0}.more{margin:22px 6% 0 11%;max-width:68ch}.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}figure{margin:0}figcaption{font-size:14px;margin-top:5px}.life{--accent:#516c50}.life strong,.life .date{color:#516c50}body:not(:has(#full:checked)) .life{display:none}#about{grid-template-columns:1fr 2fr;margin:8vw 0}#portrait{aspect-ratio:4/5}#about a{color:var(--rust)}iframe{aspect-ratio:16/9}section{scroll-margin-top:24px}
+@media(max-width:750px){body{font-size:15px}nav,footer,.links{font-size:15px}nav a:first-child{font-size:28px}nav a:last-child{padding:7px 10px}header{grid-template-columns:1fr;gap:28px;margin:40px 0 60px}header svg{max-height:270px;width:auto;max-width:100%;justify-self:center}.bar{display:block;margin-bottom:8px}label{font-size:19px;margin-top:20px}.hint{font-size:13px}.year{display:block}h3{margin:20px 0 0}.entry{margin-left:8px;padding-left:18px}.entry>summary{grid-template-columns:27% 1fr 18px;gap:6px 12px}.entry .slot{grid-area:1/1/3/2;aspect-ratio:1}.date{grid-column:2;padding:0;font-size:11px}.desc{grid-column:2;font-size:14px}.entry>summary:after{grid-area:1/3/3/4}.more{margin:16px 0}.gallery{grid-template-columns:1fr}.gallery .slot{aspect-ratio:16/9}strong{font-size:22px}#about{display:block;margin:55px 0}#portrait{width:130px;margin-bottom:22px}}
+#resume strong:after{content:' ＋'}#resume[open] strong:after{content:' −'}body:not(:has(#full:checked)) #ndao:before{top:32px}body:not(:has(#full:checked)) #earlier:before{bottom:calc(100% - 36px)}.entry[open]:after{background:var(--accent)}.entry>summary:before{content:'';position:absolute;left:0;top:53px;width:9px;height:44px;background:#bd6848;clip-path:polygon(0 0,100% 20%,100% 80%,0 100%,0 95%,83% 78%,83% 22%,0 5%)}.year:last-child .entry:last-child summary:before,body:not(:has(#full:checked)) #earlier summary:before{display:none}summary:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--rust);outline-offset:4px}</style>
+<body id="top"><nav><a href="#top">YL<em>.</em></a><a href="#about">About</a><a href="https://www.linkedin.com/in/yufei-li-41989a2a9/">Contact ↗</a><a href="#resume">Résumé ↓</a></nav>
+<main><header><div><small>Electrical Engineering · UC San Diego</small><h1>Hi, I’m Yufei<em>.</em></h1><p>Why does a circuit work in simulation and surprise me on the bench?</p><div class="links"><a class="cta" href="#timeline">Explore my journey ↓</a><a href="#about">About me ↘</a></div></div>
 <svg viewBox="0 0 480 440" role="img" aria-label="Illustration of sunrise over Utah canyons, with circuit traces following the rock formations">
 <rect width="480" height="440" fill="#eadcc3"/><circle cx="293" cy="157" r="85" fill="#fff9dc"/>
 <path fill="#d88859" d="M0 245L190 176H240V211H280V230H480V440H0"/>
@@ -35,16 +16,66 @@ nav{flex-wrap:wrap}section>div,article>div{min-width:0}details{margin:1em 0}summ
 <g fill="none" stroke="#ffd9a0" stroke-width="2">
 <path d="M0 105H53L93 145V214L175 296M0 125H45L77 157V221L159 303V355M480 165H418L387 196V241L305 323V378M480 185H424L403 206V248L328 323"/>
 <circle cx="175" cy="296" r="6"/><circle cx="159" cy="355" r="6"/><circle cx="305" cy="378" r="6"/><circle cx="328" cy="323" r="6"/></g></svg></header>
-<article id="rover"><div><small>Yonder Dynamics · Utah 2026</small><h2>University Rover Challenge</h2><figure class="slot photo" id="rover-photo"><figcaption><svg viewBox="0 0 32 24" aria-hidden="true"><rect x="1" y="1" width="30" height="22" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg>Rover photo to come</figcaption></figure></div><div>
-<p>The night before the Science Mission at the University Rover Challenge, our electronics lab had a mountain view. It was an Airbnb balcony.</p>
-<figure class="slot photo" id="utah-photo"><figcaption><svg viewBox="0 0 32 24" aria-hidden="true"><rect x="1" y="1" width="30" height="22" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg>Fieldwork photo to come</figcaption></figure></div></article>
-<section id="research"><h2>Research</h2><div>
-<h3>AI-assisted circuit design</h3><p class="pending">Project notes to come.</p><figure class="slot photo" id="circuit-image"><figcaption><svg viewBox="0 0 32 24" aria-hidden="true"><rect x="1" y="1" width="30" height="22" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg>Circuit diagram to come</figcaption></figure>
-<h3>NDAO Lab</h3><p class="pending">Research notes to come.</p><figure class="slot photo" id="lab-photo"><figcaption><svg viewBox="0 0 32 24" aria-hidden="true"><rect x="1" y="1" width="30" height="22" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg>Lab photo to come</figcaption></figure></div></section>
-<section id="hardware"><h2>Hardware</h2><div><p class="pending">Project details to come.</p><div class="gallery"><div><h3>Yonder Dynamics</h3><figure class="slot photo" id="board-0"><figcaption><svg viewBox="0 0 32 24" aria-hidden="true"><rect x="1" y="1" width="30" height="22" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg>Project photo to come</figcaption></figure></div><div><h3>Rocket Propulsion Lab</h3><figure class="slot photo" id="board-1"><figcaption><svg viewBox="0 0 32 24" aria-hidden="true"><rect x="1" y="1" width="30" height="22" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg>Project photo to come</figcaption></figure></div><div><h3>STMicroelectronics</h3><figure class="slot photo" id="board-2"><figcaption><svg viewBox="0 0 32 24" aria-hidden="true"><rect x="1" y="1" width="30" height="22" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg>Project photo to come</figcaption></figure></div><div><h3>ECE 5</h3><figure class="slot photo" id="board-3"><figcaption><svg viewBox="0 0 32 24" aria-hidden="true"><rect x="1" y="1" width="30" height="22" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg>Project photo to come</figcaption></figure></div></div><figure class="slot video" id="demo-video"><figcaption><svg viewBox="0 0 32 24" aria-hidden="true"><rect x="1" y="1" width="30" height="22" rx="3"/><path d="M13 7L21 12L13 17Z"/></svg>Demo video to come</figcaption></figure></div></section>
-<section id="stage"><h2>Stand-up</h2><div><p class="pending">More to come.</p><div id="clips"><figure class="slot video" id="stage-video"><figcaption><svg viewBox="0 0 32 24" aria-hidden="true"><rect x="1" y="1" width="30" height="22" rx="3"/><path d="M13 7L21 12L13 17Z"/></svg>Performance video to come</figcaption></figure></div><figure class="slot photo" id="stage-photo"><figcaption><svg viewBox="0 0 32 24" aria-hidden="true"><rect x="1" y="1" width="30" height="22" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg>Stage photo to come</figcaption></figure></div></section>
-<section id="about"><div><h2>About me</h2><figure class="slot portrait" id="portrait"><figcaption><svg viewBox="0 0 32 24" aria-hidden="true"><rect x="1" y="1" width="30" height="22" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg>Portrait to come</figcaption></figure></div><div><p class="pending">Bio to come.</p></div></section>
-</main>
+<section id="timeline"><div class="bar"><h2>The story so far<em>.</em></h2><div><label>The full story <input type="checkbox" role="switch" id="full" aria-describedby="hint"></label><div class="hint" id="hint">Include hobbies &amp; travels</div></div></div>
+<div id="work">
+<div class="year"><h3>2026</h3><div>
+<details class="entry life" id="travel">
+<summary><span class="date">DEC</span><span class="slot" id="travel-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>Hawaiʻi</strong>Oʻahu and the Big Island.</span></summary>
+<div class="more"><span class="slot" id="island-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span></div>
+</details>
+<details class="entry" id="ndao">
+<summary><span class="date">OCT</span><span class="slot" id="lab-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>NDAO Lab</strong>I align optics and troubleshoot the electronics behind each spectrum.</span></summary>
+<div class="more"><p>I set up the optical bench and align the light path into an HR4000 spectrometer. I use SpectraSuite to record spectra, wire devices and replace components on circuit boards before functional testing.</p></div>
+</details>
+<details class="entry" id="rpl">
+<summary><span class="date">FALL</span><span class="slot" id="board-1" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>Rocket Propulsion Lab</strong>I build circuit boards for our avionics team.</span></summary>
+<div class="more"><p>I design electronic hardware and fabricate boards at UC San Diego. Integrating avionics with propulsion systems raises practical questions. Who will connect the board, how will they test it, and what might they miss under pressure?</p></div>
+</details>
+<details class="entry" id="research">
+<summary><span class="date">JUL</span><span class="slot" id="circuit-image" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>AI-assisted circuit design</strong>I test AI-generated circuits in Cadence and LTspice.</span></summary>
+<div class="more"><p>In Professor Gudem’s group, I document design choices and simulation steps so others can reproduce them. I also build Python pipelines to extract and classify schematic symbols and augment image datasets.</p></div>
+</details>
+<details class="entry" id="rover">
+<summary><span class="date">JUN</span><span class="slot" id="rover-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>University Rover Challenge</strong>Three sensors, one damaged board and a night in Utah.</span></summary>
+<div class="more"><p>The night before the Science Mission at the University Rover Challenge, our electronics lab had a mountain view. It was an Airbnb balcony.</p><p>Identical XT30 connectors on the 5 V and 12 V lines led to a wiring mix-up that damaged our Raspberry Pi Pico. I remapped the pins and soldered an Arduino Nano onto a prototype board while my teammates adapted the code. By sunrise, all three sensors were working again.</p><div class="gallery"><figure><span class="slot" id="utah-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><figcaption>Overnight repair</figcaption></figure><figure><span class="slot" id="rover-video" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 2L26 12L9 22Z"/></svg></span><figcaption>Rover in action</figcaption></figure></div><p>Back at Yonder Dynamics, I helped the team distinguish connectors by voltage and improve testing across teams.</p></div>
+</details></div></div>
+
+<div class="year"><h3>2025</h3><div>
+<details class="entry" id="robot">
+<summary><span class="date">DEC</span><span class="slot" id="board-3" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>Line-following robot</strong>I tuned a PID controller to keep our robot on track.</span></summary>
+<div class="more"><p>Our ECE 5 team used seven photoresistors to sense the line. I soldered components, wrote code for the ESP32 and tuned the controller to smooth out the turns.</p><span class="slot" id="demo-video" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 2L26 12L9 22Z"/></svg></span></div>
+</details>
+<details class="entry" id="hardware">
+<summary><span class="date">FALL</span><span class="slot" id="board-0" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>Yonder Dynamics</strong>I designed the driver station PCB for our Mars rover.</span></summary>
+<div class="more"><p>I laid out the board in Altium Designer, soldered components, crimped connectors and helped test the science box.</p></div>
+</details>
+<details class="entry" id="ucsd">
+<summary><span class="date">SEP</span><span class="slot" id="campus-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>UC San Diego</strong>I started my degree in electrical engineering.</span></summary>
+<div class="more"><p>My coursework includes circuit analysis, programming, signals and systems, linear algebra and physics.</p></div>
+</details></div></div>
+
+<div class="year"><h3>2024</h3><div>
+<details class="entry" id="stm">
+<summary><span class="date">AUG</span><span class="slot" id="board-2" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>STMicroelectronics</strong>I traced signals on an oscilloscope to find faults in control circuits.</span></summary>
+<div class="more"><p>During my internship in Shenzhen, I wrote embedded C to configure pins and control peripherals on STM32F091 microcontrollers. I also helped assemble the control circuits.</p></div>
+</details>
+<details class="entry" id="earlier">
+<summary><span class="date">UK</span><span class="slot" id="uk-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>Before California</strong>Physics club and GCSE tutoring in the UK.</span></summary>
+<div class="more"><p>I led the Physics Club at Oxford International College in 2024–25. From 2023 to 2025, I volunteered at Polydemia Club, helping GCSE students with maths, physics and biology.</p></div>
+</details></div></div>
+
+<div class="year life" id="life"><h3>Life</h3><div>
+<details class="entry life" id="stage">
+<summary><span class="date">LIVE</span><span class="slot" id="stage-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>Stand-up</strong></span></summary>
+<div class="more"><div id="clips"><span class="slot" id="stage-video" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 2L26 12L9 22Z"/></svg></span></div></div>
+</details>
+<details class="entry life" id="hobbies">
+<summary><span class="date">PLAY</span><span class="slot" id="hobby-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>Outside the lab</strong>Archery, swimming and piano.</span></summary>
+<div class="more"><span class="slot" id="archery-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span></div>
+</details></div></div>
+</div></section>
+<section id="about"><span class="slot" id="portrait" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><div><small>Yufei Li · UC San Diego</small><h2>About me</h2><p>I study electrical engineering at UC San Diego. Why do simulations and measurements disagree? That question keeps me moving between circuit design, optical experiments and hands-on debugging. I want to take it all the way down to the chip.</p><a href="https://www.linkedin.com/in/yufei-li-41989a2a9/">Connect on LinkedIn ↗</a></div></section>
+<details id="resume"><summary><strong>Résumé · Yufei Li</strong></summary><p>UC San Diego · B.S. in Electrical Engineering, in progress</p><p>Research assistant · NDAO Lab (Oct 2026–present) and Professor Gudem’s AI/ML Group (Jul 2026–present)</p><p>Intern · STMicroelectronics, Shenzhen (Aug 2024)</p><p>Hardware · Altium Designer, KiCad, Cadence, LTspice, PCB assembly and oscilloscope testing</p><p>Programming · C, Python, MATLAB, Verilog</p></details></main>
 <script>
 // Add a clip as {id: 'YouTube ID', title: 'Set title', language: 'Mandarin', transcript: '...'}
 const sets = []
@@ -68,5 +99,17 @@ for (const set of sets) {
   }
   document.getElementById('clips').append(figure)
 }
+</script>
+<script>
+function reveal(){
+  const item=document.getElementById(location.hash.slice(1))
+  if(!item)return
+  if(item.closest('.life'))document.getElementById('full').checked=true
+  if(item.matches('details'))item.open=true
+  item.scrollIntoView()
+}
+window.addEventListener('hashchange',reveal)
+window.addEventListener('load',reveal)
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{if(a.hash===location.hash)reveal()}))
 </script>
 <footer><a href="https://www.linkedin.com/in/yufei-li-41989a2a9/">Connect on LinkedIn ↗</a><a href="#top">Back to top ↑</a></footer></html>
