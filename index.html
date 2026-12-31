@@ -3,26 +3,68 @@
 <title>Yufei Li — Electrical Engineering at UC San Diego</title>
 <style>
 *{box-sizing:border-box}body{--paper:#faf8f3;--rust:#ae4524;--ink:#261d19;--serif:Georgia,'Times New Roman',serif;background:var(--paper);color:var(--ink);margin:auto;width:min(90%,1100px);font:17px/1.55 system-ui,sans-serif}a{color:inherit;text-decoration:none}a:hover,em,summary:hover strong,details[open]>summary strong{color:var(--rust)}em{font-style:normal}nav,footer,.bar,label,.links{display:flex;align-items:center;gap:clamp(15px,3vw,38px)}nav,footer{padding:24px 0;font:600 18px var(--serif)}nav a:first-child,footer a:first-child{margin-right:auto}nav a:first-child{font-size:38px;letter-spacing:-2px}nav a:last-child,.cta{padding:9px 18px;border:1px solid;border-radius:40px}header,#about{display:grid;grid-template-columns:1.23fr 1fr;align-items:center;gap:7%;margin:4vw 0 8vw}header svg{width:100%;display:block;border-radius:48% 48% 12px 12px}small,.date{font:600 13px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em}small{color:var(--rust)}h1,h2,h3,strong{font-family:var(--serif);line-height:1.06;letter-spacing:-.045em;margin:0}h1{font-size:clamp(48px,7vw,90px);margin:.22em 0}header p{font:clamp(22px,2.3vw,32px)/1.28 var(--serif);max-width:25em}.cta{background:var(--rust);color:white;border:0;border-radius:8px}.cta:hover{color:white;background:#843317}.links{font:600 17px var(--serif)}.bar{justify-content:space-between;margin-bottom:36px}h2{font-size:clamp(40px,5.6vw,72px)}label{font:bold 22px var(--serif);gap:14px;cursor:pointer}label input{appearance:none;margin:0;width:50px;height:28px;border-radius:18px;background:#cbc3b7;padding:4px;cursor:pointer}label input:before{content:'';display:block;width:20px;height:20px;background:white;border-radius:50%}label input:checked{background:#50694e}label input:checked:before{transform:translateX(22px)}.hint{font-size:14px;color:#655c52;margin-top:4px}
-.year{display:grid;grid-template-columns:16% 84%}h3{font-size:clamp(32px,4.6vw,58px);padding-top:16px}.entry{position:relative;padding:20px 0 24px 3.3%;--accent:var(--rust);scroll-margin-top:28px}.entry:before{content:'';position:absolute;left:0;top:0;bottom:0;width:1.5px;background:#bd6848}.entry:after{content:'';position:absolute;left:-7px;top:29px;border:2px solid var(--accent);width:11px;height:11px;border-radius:50%;background:var(--paper)}.entry[open]:after{background:var(--accent)}.year:first-child .entry:first-child:before{top:32px}.year:last-child .entry:last-child:before{bottom:calc(100% - 36px)}summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}.entry>summary{display:grid;grid-template-columns:8% 25% 1fr 24px;gap:3%;align-items:start}.date{padding-top:6px}.entry>summary:after{content:'+';font:28px var(--serif);align-self:center;text-align:center}.entry[open]>summary:after{content:'−'}strong{display:block;font-size:clamp(25px,2.9vw,36px);margin-bottom:9px;letter-spacing:-.035em}.desc{line-height:1.45;color:#4a413a}.slot{display:grid;place-items:center;aspect-ratio:16/9;width:100%;border-radius:10px;background:#eae5dc;color:#948a7c;overflow:hidden}.slot svg{width:26px}.slot img,.slot video,iframe{width:100%;height:100%;object-fit:cover;border:0}.more{margin:22px 6% 0 11%;max-width:68ch}.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}figure{margin:0}figcaption{font-size:14px;margin-top:5px}.life{--accent:#516c50}.life strong,.life .date{color:#516c50}body:not(:has(#full:checked)) .life{display:none}#about{grid-template-columns:1fr 2fr;margin:8vw 0}#portrait{aspect-ratio:4/5}#about a{color:var(--rust)}iframe{aspect-ratio:16/9}section{scroll-margin-top:24px}
+.year{display:grid;grid-template-columns:16% 84%}h3{font-size:clamp(32px,4.6vw,58px);padding-top:16px}.entry{position:relative;padding:20px 0 24px 3.3%;--accent:var(--rust);scroll-margin-top:28px}.entry:before{content:'';position:absolute;left:0;top:0;bottom:0;width:1.5px;background:#bd6848}.entry:after{content:'';position:absolute;left:-7px;top:29px;border:2px solid var(--accent);width:11px;height:11px;border-radius:50%;background:var(--paper)}.entry[open]:after{background:var(--accent)}.year:first-child .entry:first-child:before{top:32px}.year:last-child .entry:last-child:before{bottom:calc(100% - 36px)}summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}.entry>summary{display:grid;grid-template-columns:8% 25% 1fr 24px;gap:3%;align-items:start}.date{padding-top:6px}.entry>summary:after{content:'+';font:28px var(--serif);align-self:center;text-align:center}.entry[open]>summary:after{content:'−'}strong{display:block;font-size:clamp(25px,2.9vw,36px);margin-bottom:9px;letter-spacing:-.035em}.desc{line-height:1.45;color:#4a413a}.slot{display:grid;place-items:center;aspect-ratio:16/9;width:100%;border-radius:10px;background:#eae5dc;color:#948a7c;overflow:hidden}.slot svg{width:26px}.slot img,.slot video,iframe{width:100%;height:100%;object-fit:cover;border:0}.more{margin:22px 6% 0 11%;max-width:68ch}.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}figure{margin:0}figcaption{font-size:14px;margin-top:5px}.life{--accent:#516c50}.life strong,.life .date{color:#516c50}#about{grid-template-columns:1fr 2fr;margin:8vw 0}#portrait{aspect-ratio:4/5}#about a{color:var(--rust)}iframe{aspect-ratio:16/9}section{scroll-margin-top:24px}
 @media(max-width:750px){body{font-size:15px}nav,footer,.links{font-size:15px}nav a:first-child{font-size:28px}nav a:last-child{padding:7px 10px}header{grid-template-columns:1fr;gap:28px;margin:40px 0 60px}header svg{max-height:270px;width:auto;max-width:100%;justify-self:center}.bar{display:block;margin-bottom:8px}label{font-size:19px;margin-top:20px}.hint{font-size:13px}.year{display:block}h3{margin:20px 0 0}.entry{margin-left:8px;padding-left:18px}.entry>summary{grid-template-columns:27% 1fr 18px;gap:6px 12px}.entry .slot{grid-area:1/1/3/2;aspect-ratio:1}.date{grid-column:2;padding:0;font-size:11px}.desc{grid-column:2;font-size:14px}.entry>summary:after{grid-area:1/3/3/4}.more{margin:16px 0}.gallery{grid-template-columns:1fr}.gallery .slot{aspect-ratio:16/9}strong{font-size:22px}#about{display:block;margin:55px 0}#portrait{width:130px;margin-bottom:22px}}
-#resume strong:after{content:' ＋'}#resume[open] strong:after{content:' −'}body:not(:has(#full:checked)) #ndao:before{top:32px}body:not(:has(#full:checked)) #earlier:before{bottom:calc(100% - 36px)}.entry[open]:after{background:var(--accent)}.entry>summary:before{content:'';position:absolute;left:0;top:53px;width:9px;height:44px;background:#bd6848;clip-path:polygon(0 0,100% 20%,100% 80%,0 100%,0 95%,83% 78%,83% 22%,0 5%)}.year:last-child .entry:last-child summary:before,body:not(:has(#full:checked)) #earlier summary:before{display:none}summary:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--rust);outline-offset:4px}</style>
-<body id="top"><nav><a href="#top">YL<em>.</em></a><a href="#about">About</a><a href="https://www.linkedin.com/in/yufei-li-41989a2a9/">Contact ↗</a><a href="#resume">Résumé ↓</a></nav>
-<main><header><div><small>Electrical Engineering · UC San Diego</small><h1>Hi, I’m Yufei<em>.</em></h1><p>Why does a circuit work in simulation and surprise me on the bench?</p><div class="links"><a class="cta" href="#timeline">Explore my journey ↓</a><a href="#about">About me ↘</a></div></div>
-<svg viewBox="0 0 480 440" role="img" aria-label="Illustration of sunrise over Utah canyons, with circuit traces following the rock formations">
+#resume strong:after{content:' ＋'}#resume[open] strong:after{content:' −'}body:not(:has(#full:checked)) #ndao:before{top:32px}body:not(:has(#full:checked)) #earlier:before{bottom:calc(100% - 36px)}.entry[open]:after{background:var(--accent)}.entry>summary:before{content:'';position:absolute;left:0;top:53px;width:9px;height:44px;background:#bd6848;clip-path:polygon(0 0,100% 20%,100% 80%,0 100%,0 95%,83% 78%,83% 22%,0 5%)}.year:last-child .entry:last-child summary:before,body:not(:has(#full:checked)) #earlier summary:before{display:none}summary:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--rust);outline-offset:4px}
+/* Opening scene */
+header#about{display:grid;grid-template-columns:1.25fr 1fr;gap:5%;margin:4vw 0 8vw;align-items:center}
+#about h1{font-size:clamp(42px,5.8vw,75px);letter-spacing:-.055em;margin:.18em 0 .3em}
+#about .intro{font:italic clamp(23px,2.1vw,31px)/1.24 var(--serif);color:var(--rust);margin:0 0 .8em}
+#about .bio{font:normal clamp(16px,1.3vw,19px)/1.6 system-ui,sans-serif;max-width:50ch;margin:0 0 1.6em}
+#about a.cta{color:white}#about .links{flex-wrap:wrap;gap:18px}
+#portrait{display:none}#about .scene{width:100%;height:auto;max-height:none}
+#motion{font:14px system-ui;background:transparent;color:#625349;border:none;cursor:pointer;padding:8px 0}
+.sky{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.sky:before,.sky:after{content:'';position:absolute;width:58vw;height:65vh;top:-12vh;right:-13vw;background:radial-gradient(ellipse,#efb57042,transparent 70%);animation:float 17s ease-in-out infinite alternate}
+.sky:after{top:54%;left:-32vw;background:radial-gradient(ellipse,#db82572e,transparent 70%);animation-delay:-8s}
+.sky i{position:absolute;left:var(--x);top:var(--y);width:var(--size);aspect-ratio:1;background:#c57935;opacity:.48;clip-path:polygon(50% 0,60% 39%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 39%);animation:glint 9s ease-in-out var(--delay) infinite alternate}
+@keyframes float{to{transform:translate(-15vw,18vh)}}@keyframes glint{to{transform:translate(7px,-48px) rotate(40deg);opacity:.1}}
+.scene>circle{animation:sun 12s ease-in-out infinite alternate}@keyframes sun{to{transform:translateY(-24px);fill:#fffdf1}}
+.scene .signal{stroke:#fffceb;stroke-width:4;stroke-dasharray:16 355;stroke-linecap:round;animation:signal 7s linear infinite}@keyframes signal{to{stroke-dashoffset:-371}}
+/* Two tracks */
+.tracks{display:grid;grid-template-columns:minmax(0,0fr) minmax(0,1fr);align-items:start;transition:grid-template-columns .65s cubic-bezier(.22,.7,.23,1)}
+.expanded .tracks{grid-template-columns:minmax(0,.54fr) minmax(0,1fr)}
+#life{overflow:hidden;visibility:hidden;opacity:0;transform:translateX(-24px);transition:opacity .28s,transform .48s,visibility .48s}
+.expanded #life{visibility:visible;opacity:1;transform:none;transition-delay:.18s}
+.personal{width:min(30vw,330px);padding:0 12px 16px 9px}.personal h3{font-size:clamp(28px,3vw,40px);color:#50694e;margin-bottom:16px}
+#life .entry{padding:12px 0 24px 20px}#life .entry:before{background:#809378}#life .entry:after{top:17px}
+#life summary{grid-template-columns:1fr 24px;gap:8px}#life summary:before{display:none}#life .slot,#life .date,#life .desc{grid-column:1/-1;grid-row:auto}#life summary:after{grid-column:2;grid-row:1}#life .date{grid-column:1;grid-row:1}#life strong{font-size:26px}#life .more{margin:12px 0}#life .slot{aspect-ratio:16/9}
+#work #ndao:before{top:32px}#work #earlier:before{bottom:calc(100% - 36px)}#work #earlier summary:before{display:none}
+label input:before{transition:transform .28s}.entry[open] .more{animation:open .32s ease-out}@keyframes open{from{opacity:0;transform:translateY(-8px)}}
+@media(min-width:751px){.expanded #work strong{font-size:clamp(21px,2.1vw,29px)}.expanded #work h3{font-size:clamp(28px,3.3vw,43px)}.expanded #work .desc{font-size:15px}.expanded #work .entry{padding-left:20px}.expanded #work summary{grid-template-columns:10% 23% 1fr 18px}}
+@media(max-width:750px){header#about{grid-template-columns:1fr;margin:32px 0 54px;gap:24px}#about .scene{width:min(75%,310px)}.tracks,.expanded .tracks{grid-template-columns:100%;grid-template-rows:0fr auto;align-items:stretch;transition:grid-template-rows .55s ease}.expanded .tracks{grid-template-rows:1fr auto}#life{min-height:0}.personal{width:100%}#life summary .slot{max-width:255px}footer{flex-wrap:wrap}.sky i{opacity:.2}}
+body.still *,body.still *:before,body.still *:after{animation:none!important;transition:none!important}
+</style>
+<body id="top"><div class="sky" aria-hidden="true"><i style="--x:1%;--y:0%;--size:7px;--delay:-0s"></i><i style="--x:97%;--y:37%;--size:10px;--delay:-1.7s"></i><i style="--x:3%;--y:74%;--size:13px;--delay:-3.4s"></i><i style="--x:96%;--y:11%;--size:16px;--delay:-5.1s"></i><i style="--x:1%;--y:48%;--size:7px;--delay:-6.8s"></i><i style="--x:98%;--y:85%;--size:10px;--delay:-8.5s"></i><i style="--x:3%;--y:22%;--size:13px;--delay:-10.2s"></i><i style="--x:97%;--y:59%;--size:16px;--delay:-11.9s"></i><i style="--x:1%;--y:96%;--size:7px;--delay:-13.6s"></i><i style="--x:96%;--y:33%;--size:10px;--delay:-15.299999999999999s"></i><i style="--x:3%;--y:70%;--size:13px;--delay:-17s"></i><i style="--x:98%;--y:7%;--size:16px;--delay:-18.7s"></i><i style="--x:1%;--y:44%;--size:7px;--delay:-20.4s"></i><i style="--x:97%;--y:81%;--size:10px;--delay:-22.099999999999998s"></i><i style="--x:3%;--y:18%;--size:13px;--delay:-23.8s"></i><i style="--x:96%;--y:55%;--size:16px;--delay:-25.5s"></i></div><nav><a href="#top">YL<em>.</em></a><a href="#about">About</a><a href="https://www.linkedin.com/in/yufei-li-41989a2a9/">Contact ↗</a><a href="#resume">Résumé ↓</a></nav>
+<main><header id="about"><div><small>About me · Yufei Li</small>
+<h1><span id="hello">Hello</span><em>.</em></h1>
+<p class="intro">I’m Yufei. I’m glad you found your way here.</p>
+<p class="bio">I study electrical engineering at UC San Diego. Why does a circuit work in simulation and surprise me on the bench? That question keeps me moving between circuit design, optical experiments and hands-on debugging. I want to take it all the way down to the chip.</p>
+<div class="links"><a class="cta" href="#timeline">Explore my journey ↓</a><button type="button" id="motion">Pause motion</button></div></div>
+<svg class="scene" viewBox="0 0 480 440" role="img" aria-label="Illustration of sunrise over Utah canyons, with circuit traces following the rock formations">
 <rect width="480" height="440" fill="#eadcc3"/><circle cx="293" cy="157" r="85" fill="#fff9dc"/>
 <path fill="#d88859" d="M0 245L190 176H240V211H280V230H480V440H0"/>
 <path fill="#b14e31" d="M0 44H76V87H123L138 188L210 262V440H0M480 94H407V137H362L350 228L261 304V440H480"/>
 <path fill="#602e27" d="M0 202L105 296H164L301 440H0M480 221L405 271H366L246 440H480"/>
 <g fill="none" stroke="#ffd9a0" stroke-width="2">
 <path d="M0 105H53L93 145V214L175 296M0 125H45L77 157V221L159 303V355M480 165H418L387 196V241L305 323V378M480 185H424L403 206V248L328 323"/>
-<circle cx="175" cy="296" r="6"/><circle cx="159" cy="355" r="6"/><circle cx="305" cy="378" r="6"/><circle cx="328" cy="323" r="6"/></g></svg></header>
+<circle cx="175" cy="296" r="6"/><circle cx="159" cy="355" r="6"/><circle cx="305" cy="378" r="6"/><circle cx="328" cy="323" r="6"/><path class="signal" d="M0 105H53L93 145V214L175 296M0 125H45L77 157V221L159 303V355M480 165H418L387 196V241L305 323V378M480 185H424L403 206V248L328 323"/></g></svg>
+<span class="slot" id="portrait" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span></header>
 <section id="timeline"><div class="bar"><h2>The story so far<em>.</em></h2><div><label>The full story <input type="checkbox" role="switch" id="full" aria-describedby="hint"></label><div class="hint" id="hint">Include hobbies &amp; travels</div></div></div>
-<div id="work">
-<div class="year"><h3>2026</h3><div>
-<details class="entry life" id="travel">
-<summary><span class="date">DEC</span><span class="slot" id="travel-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>Hawaiʻi</strong>Oʻahu and the Big Island.</span></summary>
+<div class="tracks"><aside class="life" id="life"><div class="personal"><h3>After hours<em>.</em></h3><details class="entry life" id="travel">
+<summary><span class="date">DEC 2026</span><span class="slot" id="travel-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>Hawaiʻi</strong>Oʻahu and the Big Island.</span></summary>
 <div class="more"><span class="slot" id="island-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span></div>
 </details>
+<details class="entry life" id="stage">
+<summary><span class="date">LIVE</span><span class="slot" id="stage-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>Stand-up</strong></span></summary>
+<div class="more"><div id="clips"><span class="slot" id="stage-video" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 2L26 12L9 22Z"/></svg></span></div></div>
+</details>
+<details class="entry life" id="hobbies">
+<summary><span class="date">PLAY</span><span class="slot" id="hobby-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>Outside the lab</strong>Archery, swimming and piano.</span></summary>
+<div class="more"><span class="slot" id="archery-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span></div>
+</details></div></aside><div id="work">
+<div class="year"><h3>2026</h3><div>
+
 <details class="entry" id="ndao">
 <summary><span class="date">OCT</span><span class="slot" id="lab-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>NDAO Lab</strong>I align optics and troubleshoot the electronics behind each spectrum.</span></summary>
 <div class="more"><p>I set up the optical bench and align the light path into an HR4000 spectrometer. I use SpectraSuite to record spectra, wire devices and replace components on circuit boards before functional testing.</p></div>
@@ -64,17 +106,9 @@
 <div class="more"><p>I led the Physics Club at Oxford International College in 2024–25. From 2023 to 2025, I volunteered at Polydemia Club, helping GCSE students with maths, physics and biology.</p></div>
 </details></div></div>
 
-<div class="year life" id="life"><h3>Life</h3><div>
-<details class="entry life" id="stage">
-<summary><span class="date">LIVE</span><span class="slot" id="stage-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>Stand-up</strong></span></summary>
-<div class="more"><div id="clips"><span class="slot" id="stage-video" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 2L26 12L9 22Z"/></svg></span></div></div>
-</details>
-<details class="entry life" id="hobbies">
-<summary><span class="date">PLAY</span><span class="slot" id="hobby-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>Outside the lab</strong>Archery, swimming and piano.</span></summary>
-<div class="more"><span class="slot" id="archery-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span></div>
-</details></div></div>
+</div>
 </div></section>
-<section id="about"><span class="slot" id="portrait" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><div><small>Yufei Li · UC San Diego</small><h2>About me</h2><p>I study electrical engineering at UC San Diego. Why do simulations and measurements disagree? That question keeps me moving between circuit design, optical experiments and hands-on debugging. I want to take it all the way down to the chip.</p><a href="https://www.linkedin.com/in/yufei-li-41989a2a9/">Connect on LinkedIn ↗</a></div></section>
+
 <details id="resume"><summary><strong>Résumé · Yufei Li</strong></summary><p>UC San Diego · B.S. in Electrical Engineering, in progress</p><p>Research assistant · NDAO Lab (Oct 2026–present) and Professor Gudem’s AI/ML Group (Jul 2026–present)</p><p>Intern · STMicroelectronics, Shenzhen (Aug 2024)</p><p>Hardware · Altium Designer, KiCad, Cadence, LTspice, PCB assembly and oscilloscope testing</p><p>Programming · C, Python, MATLAB, Verilog</p></details></main>
 <script>
 // Add a clip as {id: 'YouTube ID', title: 'Set title', language: 'Mandarin', transcript: '...'}
@@ -101,12 +135,36 @@ for (const set of sets) {
 }
 </script>
 <script>
+
+const toggle=document.getElementById('full')
+function layout(){
+  document.body.classList.toggle('expanded',toggle.checked)
+  document.getElementById('life').inert=!toggle.checked
+}
+toggle.addEventListener('change',layout)
+layout()
+function greet(){
+  const hour=new Date().getHours()
+  document.getElementById('hello').textContent=hour<5||hour>=22?'Hello, night owl':hour<12?'Good morning':hour<17?'Good afternoon':'Good evening'
+}
+greet()
+setInterval(greet,60000)
+const motion=document.getElementById('motion')
+const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+function still(value){
+  document.body.classList.toggle('still',value)
+  motion.textContent=value?'Play motion':'Pause motion'
+}
+still(reduced.matches)
+reduced.addEventListener('change',event=>still(event.matches))
+motion.onclick=()=>still(!document.body.classList.contains('still'))
 function reveal(){
   const item=document.getElementById(location.hash.slice(1))
   if(!item)return
-  if(item.closest('.life'))document.getElementById('full').checked=true
+  if(item.closest('.life')){toggle.checked=true;layout()}
   if(item.matches('details'))item.open=true
   item.scrollIntoView()
+  if(item.closest('.life'))document.querySelector('.tracks').addEventListener('transitionend',event=>{if(event.target===event.currentTarget)item.scrollIntoView()},{once:true})
 }
 window.addEventListener('hashchange',reveal)
 window.addEventListener('load',reveal)
