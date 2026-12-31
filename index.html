@@ -53,6 +53,7 @@ label input:before{transition:transform .28s}.entry[open] .more{animation:open .
 @keyframes pulse{from{fill:#ffd49000}to{fill:#fff8cc;filter:drop-shadow(0 0 6px #ffd476)}}
 @media(max-width:750px){.tracks{--axis:3%}.expanded .tracks{--axis:50%}.expanded .entry.life{width:50%}.tracks h3,.tracks h3.tail{font-size:26px;transform:translateX(-12px)}.expanded .tracks h3{transform:translateX(-50%)}.tracks h3.tail{font-size:19px}.entry{padding-left:20px}.entry>summary{grid-template-columns:26% 1fr 18px;gap:6px 10px}.expanded .entry{padding:14px 0 16px 15px}.expanded .entry.life{padding:14px 15px 16px 0}.expanded .entry>summary{grid-template-columns:1fr 18px;gap:8px 3px}.expanded .entry>summary>.slot{grid-area:2/1/3/3;aspect-ratio:16/9}.expanded .entry>summary .date{grid-area:1/1}.expanded .entry>summary:after{grid-area:1/2;font-size:20px}.expanded .entry>summary .desc{grid-area:3/1/4/3;font-size:13px;overflow-wrap:anywhere}.expanded .entry strong{font-size:19px}.expanded .more{font-size:14px;overflow-wrap:anywhere}.key{grid-template-columns:1fr 1fr;font-size:11px}.sky i{opacity:.25}.tracks .entry:after{top:18px}footer{flex-wrap:wrap}header#about{grid-template-columns:1fr;margin:32px 0 54px;gap:24px}#about .scene{width:min(75%,310px)}}
 body.still *,body.still *:before,body.still *:after{animation:none!important;transition:none!important}
+#clips iframe{display:block;height:auto;border-radius:10px}#clips a{color:var(--rust)}@media(max-width:750px){#stage .more{width:90vw;text-align:left;position:relative;background:var(--paper);z-index:1}}
 </style>
 <body id="top"><div class="sky" aria-hidden="true"><i style="--x:1%;--y:0%;--size:7px;--delay:-0s"></i><i style="--x:97%;--y:37%;--size:10px;--delay:-1.7s"></i><i style="--x:3%;--y:74%;--size:13px;--delay:-3.4s"></i><i style="--x:96%;--y:11%;--size:16px;--delay:-5.1s"></i><i style="--x:1%;--y:48%;--size:7px;--delay:-6.8s"></i><i style="--x:98%;--y:85%;--size:10px;--delay:-8.5s"></i><i style="--x:3%;--y:22%;--size:13px;--delay:-10.2s"></i><i style="--x:97%;--y:59%;--size:16px;--delay:-11.9s"></i><i style="--x:1%;--y:96%;--size:7px;--delay:-13.6s"></i><i style="--x:96%;--y:33%;--size:10px;--delay:-15.299999999999999s"></i><i style="--x:3%;--y:70%;--size:13px;--delay:-17s"></i><i style="--x:98%;--y:7%;--size:16px;--delay:-18.7s"></i><i style="--x:1%;--y:44%;--size:7px;--delay:-20.4s"></i><i style="--x:97%;--y:81%;--size:10px;--delay:-22.099999999999998s"></i><i style="--x:3%;--y:18%;--size:13px;--delay:-23.8s"></i><i style="--x:96%;--y:55%;--size:16px;--delay:-25.5s"></i></div><nav><a href="#top">YL<em>.</em></a><a href="#about">About</a><a href="https://www.linkedin.com/in/yufei-li-41989a2a9/">Contact ↗</a><a href="#resume">Résumé ↓</a></nav>
 <main><header id="about"><div><small>About me · Yufei Li</small>
@@ -109,7 +110,7 @@ body.still *,body.still *:before,body.still *:after{animation:none!important;tra
 <div class="more"><p>I led the Physics Club at Oxford International College in 2024–25. From 2023 to 2025, I volunteered at Polydemia Club, helping GCSE students with maths, physics and biology.</p></div>
 </details>
 <div class="life timeless"><h3 class="tail">Ongoing interests</h3><details class="entry life" id="stage">
-<summary><span class="date">LIVE</span><span class="slot" id="stage-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>Stand-up</strong></span></summary>
+<summary><span class="date">LIVE</span><span class="slot" id="stage-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>Stand-up</strong>Watch my four-minute set.</span></summary>
 <div class="more"><div id="clips"><span class="slot" id="stage-video" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 2L26 12L9 22Z"/></svg></span></div></div>
 </details><details class="entry life" id="hobbies">
 <summary><span class="date">PLAY</span><span class="slot" id="hobby-photo" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="28" height="20" rx="3"/><circle cx="10" cy="8" r="2"/><path d="M3 20L12 12L16 16L22 9L30 18"/></svg></span><span class="desc"><strong>Outside the lab</strong>Archery, swimming and piano.</span></summary>
@@ -120,7 +121,7 @@ body.still *,body.still *:before,body.still *:after{animation:none!important;tra
 <details id="resume"><summary><strong>Résumé · Yufei Li</strong></summary><p>UC San Diego · B.S. in Electrical Engineering, in progress</p><p>Research assistant · NDAO Lab (Oct 2026–present) and Professor Gudem’s AI/ML Group (Jul 2026–present)</p><p>Intern · STMicroelectronics, Shenzhen (Aug 2024)</p><p>Hardware · Altium Designer, KiCad, Cadence, LTspice, PCB assembly and oscilloscope testing</p><p>Programming · C, Python, MATLAB, Verilog</p></details></main>
 <script>
 // Add a clip as {id: 'YouTube ID', title: 'Set title', language: 'Mandarin', transcript: '...'}
-const sets = []
+const sets = [{id:'bgtYxEVaFf8', title:'Yufei Li · Stand-up'}]
 if (sets.length) document.getElementById('stage-video').remove()
 for (const set of sets) {
   const figure = document.createElement('figure')
@@ -130,7 +131,12 @@ for (const set of sets) {
   player.allowFullscreen = true
   player.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(set.id) + '?cc_load_policy=1'
   const caption = document.createElement('figcaption')
-  caption.textContent = set.title + ' · ' + set.language
+  const link = document.createElement('a')
+  link.href = 'https://youtu.be/' + encodeURIComponent(set.id)
+  link.textContent = 'Watch on YouTube ↗'
+  link.target = '_blank'
+  link.rel = 'noopener'
+  caption.append(link)
   figure.append(player, caption)
   if (set.transcript) {
     const details = document.createElement('details')
